@@ -3,7 +3,7 @@
 ## *Reading: How to Use System Restore in Windows*
 
 ## Notes:
-- This topic matters in regards to what we're currently studying because our lab computer is inevitably going to be configured in ways that are a mistake since every week we learn a new process in our assignments. It's important to implement a plan B. 
+- This topic matters in regards to what we're currently studying because our lab computer is inevitably going to be configured in ways that are a mistake since every week we learn a new process in our assignments. "Human is going to human". It's important to implement a plan B. 
 
 - System restore is a great first step when you're trying to fix a major problem in Windows.
 
@@ -39,7 +39,7 @@
 
 
 ## Things I want to know more about
-- How to use system restore on Mac OS and how long it takes compared to Windows.
+- How to use system restore on Mac OS and how long it takes compared to Windows. Even though I prefer Windows, I'm sure I will need to come across to find solutions for a MAC OS.
 
 
 
