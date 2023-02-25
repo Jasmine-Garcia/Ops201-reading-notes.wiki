@@ -3,6 +3,8 @@
 # *Upguard: What is an SMB Port + Ports 445 and 139 Explained*
 
 ## Notes:
+- This topic matters to what we're studying in this module because it will help us become efficient in diagnostic operations.  
+
 - **Server Message Block Protocol (SMB Protocol)** is a client-server communication protocol used for sharing access to files, printers, serial ports, and data on a network. It can also carry transaction protocols for authenticated inter-process communication.
 
 - In short, the SMB protocol is a way for computers to talk to each other.
