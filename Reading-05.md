@@ -29,5 +29,5 @@
 
 - Implement Virtual Local Area Networks (VLANs)
 
--Use MAC Address Filtering
+- Use MAC Address Filtering
 
