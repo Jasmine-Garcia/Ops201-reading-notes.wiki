@@ -4,6 +4,8 @@
 
 **Notes:**
 
+- The topic for this article matters because it looks like a good resource to utilize to become more efficient security professionals.
+
 - **Windows Defender Security Center:**
 
 The tool will act as a dashboard for all of your security features, including third-party security to give a clearer view of any risks your PC may face. It’s been specially designed to simplify and unify all the various security settings of Windows in the same place.
