@@ -29,3 +29,8 @@ Enables adjustments in settings of SmartScreen for apps and browsers, thereby ke
 - **Family option**
 
 The page also lets you configure options for parental controls and options for habits, the activity of your kids’ online activity or manage controls for limiting access to purchasing games and apps online.
+
+- Windows Defender Security Center itself does not add any new features to Windows Defender but simply collects many of the pre-existing Windows security and privacy settings and makes them easily accessible to you.
+
+## Things I want to know more about
+The percentage of tech professionals using this Defender Security Center
