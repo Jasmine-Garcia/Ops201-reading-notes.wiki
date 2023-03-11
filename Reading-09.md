@@ -12,3 +12,6 @@
 - Flowcharts and diagrams tell a story. People learn and interpret information in different ways. Some people like to read about how something should be done, others like to see “the big picture” and then read the details. Having a flowchart or diagrams (as appropriate) is a great way to quickly communicate what activities are addressed within the SOP.
 - Consistency counts. Develop and use a consistent format or template to help make the SOP consumable.
 - It’s about the audience. However you write your SOPs, keep in mind that you’re writing them for your audience. If the SOP does not work for your audience, your SOP doesn’t work. Conduct regular periodic reviews of SOPs with the people that use them to identify and incorporate improvements.
+
+**Summary** 
+This article is important to this module because documentation is essential. Especially in this field where troubleshooting happens a lot. It can save lots of headaches and time. I always refer back to SOPs in admissions when I forget things or someone new to admissions needs assistance with a particular task.
