@@ -4,9 +4,9 @@
 
 **Notes:**
 
--*Important:* SSD failures are hard to detect. Unlike HDDs, SSDs do not emit audible signals like whirring, clicking, or humming when they’re approaching a complete shutdown. SSDs can operate in silence until they simply stop functioning.
+- *Important:* SSD failures are hard to detect. Unlike HDDs, SSDs do not emit audible signals like whirring, clicking, or humming when they’re approaching a complete shutdown. SSDs can operate in silence until they simply stop functioning.
 
-**-Here are some of the most common indicators that your SSD may be approaching its read/write cycle limit or is experiencing physical issues:**
+**Here are some of the most common indicators that your SSD may be approaching its read/write cycle limit or is experiencing physical issues:**
 
 1. Bad blocks. All storage forms are vulnerable to flawed memory. In an SSD, this takes the form of “bad blocks”—storage segments that, through memory corruption or physical damage, impede data storage and retrieval functions.
 
