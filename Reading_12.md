@@ -18,3 +18,6 @@
 
 **Summary**: After reading about pfSense, this almost reminds me of Linux in a way. Since pfSense isn't a traditional router but one that is full-featured using an old pc. Just like Linux isn't your traditional OS system and it is also fast, free, and reliable. I think this topic is important to explore because it's helpful to have as many options as opposed to just focusing on the traditional, well-known pieces of tech. This can also make technology more accessible to everyone. Lastly, I think it's important as technical professionals to have some experience with as many technologies that are out there. 
 
+## Things I want to know more about:
+
+- In what environment do people usually use pfSense?
