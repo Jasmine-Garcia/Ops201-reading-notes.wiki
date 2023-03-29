@@ -6,7 +6,7 @@
 
 ## *What are three key factors that contribute to psychologically safe teams?*
 
-**Empathy:* *This can kind of play into social sensitivity because people can observe nonverbal cues but it's important to act in the appropriate way after observing those nonverbal cues. For example, as a result of observing what's going on take appropriate measures, like saying "I hear you, and see you", and putting yourself in that team member's shoes. 
+**Empathy:** *This can kind of play into social sensitivity because people can observe nonverbal cues but it's important to act in the appropriate way after observing those nonverbal cues. For example, as a result of observing what's going on take appropriate measures, like saying "I hear you, and see you", and putting yourself in that team member's shoes. 
 
 **Open communication:**
 As mentioned by Rozovksy, good team's members had a chance to speak which in turn doesn't make anyone feel left out or feel like they're not adding their 2 cents to a project. Open communication also includes teammates being open about any hardships they might be experiencing as well as having a casual open conversation which can add a level of common ground. As a result, making people feel like they're in a safer space. 
