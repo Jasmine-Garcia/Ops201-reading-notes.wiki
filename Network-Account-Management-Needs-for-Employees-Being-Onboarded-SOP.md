@@ -74,10 +74,11 @@ HR Department processes new employees into the company and notifies the IT Depar
 - Ensure the employee has access to IT support channels for reporting problems or requesting assistance.
 
 ## References:
+- [SOP-Template](https://github.com/codefellows/seattle-ops-301n3/blob/main/class-15/SOP-example-template.md)
 - [Seattle-Ops-301n3-Lab13](https://docs.google.com/document/d/1aEOmYs2EfXnuoA6TWb1nLJsfyjU2Cw3Z4JoXHZEqnE4/edit?usp=sharing)
 - [Seattle-Ops-301-Lab14](https://docs.google.com/document/d/1Ws487TTXStKm4_-Hl5ndzFghjlRYh7yxva76JX8mW0o/edit?usp=sharing)
-- [ChatGBT Reference](https://chat.openai.com/share/42f31a28-79db-4767-aa69-b5f8dc8a86e4)
-- [Group Policy Examples](https://activedirectorypro.com/group-policy-examples-most-useful-gpos-for-security/)
+- [ChatGBT-Reference](https://chat.openai.com/share/42f31a28-79db-4767-aa69-b5f8dc8a86e4)
+- [Group-Policy-Examples](https://activedirectorypro.com/group-policy-examples-most-useful-gpos-for-security/)
 
 ## Definitions:
 - **Privilege creep**: Refers to the gradual accumulation of excessive privileges or access rights granted to a user over time, often due to changes in job roles or responsibilities, leading to potential security risks and unauthorized access.
