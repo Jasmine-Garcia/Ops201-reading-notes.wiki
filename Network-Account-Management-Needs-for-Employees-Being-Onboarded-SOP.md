@@ -4,13 +4,13 @@
 The purpose of this SOP is to establish a set of guidelines for employees being onboarded in terms of network account management. This applies to both new employees and already existing employees who will either be transferred to a different department or employees who have advanced or are relegated to a new position. For already existing employees this would be to prevent privilege creep. 
 
 ## Scope:
-This SOP applies to network configurations. 
+This SOP applies to the security of the companys network and security of the user.
 
 ## Responsibilities 
 The IT and cybersecurity department is primarily responsible for implementing, following, reviewing, and updating this policy.
 
 ## Prerequisites:
-HR Department processes new employees into the company and notifies the IT Department of a new employee or existing employee's information: name, position, department, and start date. 
+The HR Department processes new employees into the company and will need to notify the IT Department of a new incoming employee or existing employee's information: name, position, department, and start date. 
 
 ## Procedure:
 ### **1. New User Creation in ADAC**
@@ -83,5 +83,7 @@ HR Department processes new employees into the company and notifies the IT Depar
 ## Definitions:
 - **Privilege creep**: Refers to the gradual accumulation of excessive privileges or access rights granted to a user over time, often due to changes in job roles or responsibilities, leading to potential security risks and unauthorized access.
 - **ADAC**: The Active Directory Administrative Center (ADAC) in Windows Server includes enhanced management experience features. These features ease the administrative burden for managing Active Directory Domain Services (AD DS).
-- **MFA or 2FA**: Multi-Factor Authentication (MFA), also known as Two-Factor Authentication (2FA), is an important security measure that adds an extra layer of protection to user accounts. It requires users to provide multiple factors of authentication to verify their identity. Here are the steps involved in implementing MFA:
+- **MFA or 2FA**: Multi-Factor Authentication (MFA), also known as Two-Factor Authentication (2FA), is an important security measure that adds an extra layer of protection to user accounts. It requires users to provide multiple factors of authentication to verify their identity. 
 
+## Revision History:
+6/25/2023 -- "Network Account Management Needs for Employees Being Onboarded SOP.md" created by Jasmine Garcia
